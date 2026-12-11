@@ -16,6 +16,6 @@ using namespace std;
     b = pow(b, 2);
     c = sqrt(a + b);
 
-    cout << "Side C: " << c;;
+    cout << "Side C: " << c;
     return 0;
  }
